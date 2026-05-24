@@ -116,6 +116,6 @@ ecommerce/
 
 ## User Roles
 
-- **customer** - Default role, can browse, purchase, manage own orders
-- **vendor** - Can create and manage their own products
-- **admin** - Full access to all products, orders, and user management
+- **Customer** - Default role, can browse, purchase, manage own orders
+- **Vendor** - Can create and manage their own products
+- **Admin** - Full access to all products, orders, and user management
